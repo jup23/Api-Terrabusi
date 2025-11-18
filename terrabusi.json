@@ -1,0 +1,106 @@
+{
+  "empresa": "Terrabusi",
+  "ciudad-origen": "Buenos Aires",
+  "direccion": "Av. siempre viva",
+  "correo": "terrabusi@terrabusi.com",
+  "telefono": "11-1234.4567",
+  "inauguracion": "1911-05-25",
+  "productos": [
+    {
+      "id": "01",
+      "producto": "Galletas Oreo",
+      "sabor": "Chocolate",
+      "peso": [
+        "150g",
+        "300g"
+      ],
+      "vencimiento": "2025-12-31",
+      "tacc": true,
+      "ingredientes": [
+        {
+          "harina-de-trigo": true,
+          "chocolate": true,
+          "azucar": true,
+          "aceite-vegetal": true
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "producto": "Alfajores Terrabusi",
+      "sabor": "Dulce de Leche",
+      "peso": [
+        "50g",
+        "70g"
+      ],
+      "vencimiento": "2025-12-31",
+      "tacc": true,
+      "ingredientes": [
+        {
+          "harina-de-trigo": true,
+          "chocolate": true,
+          "azucar": true,
+          "aceite-vegetal": true,
+          "dulce-de-leche": true
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "producto": "Galletitas Dulces Licoln",
+      "sabor": "Vainilla",
+      "peso": [
+        "153g",
+        "459g"
+      ],
+      "vencimiento": "2025-12-31",
+      "tacc": true,
+      "ingredientes": [
+        {
+          "harina-de-trigo": true,
+          "leche": true,
+          "azucar": true,
+          "aceite-vegetal": true
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "producto": "Galletitas Variedad",
+      "sabor": "Variados",
+      "peso": [
+        "300g",
+        "390g"
+      ],
+      "vencimiento": "2025-12-31",
+      "tacc": true,
+      "ingredientes": [
+        {
+          "harina-de-trigo": true,
+          "chocolate": true,
+          "azucar": true,
+          "aceite-vegetal": true
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "producto": "Galletitas Duquesa",
+      "sabor": "Vainilla-Limon",
+      "peso": [
+        "63g",
+        "115g"
+      ],
+      "vencimiento": "2025-12-31",
+      "tacc": true,
+      "ingredientes": [
+        {
+          "harina-de-trigo": true,
+          "": true,
+          "azucar": true,
+          "aceite-vegetal": true
+        }
+      ]
+    }
+  ]
+}

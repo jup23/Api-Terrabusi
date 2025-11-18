@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<root>
+  <empresa>Terrabusi</empresa>
+  <ciudad-origen>Buenos Aires</ciudad-origen>
+  <direccion>Av. siempre viva</direccion>
+  <correo>terrabusi@terrabusi.com</correo>
+  <telefono>11-1234.4567</telefono>
+  <inauguracion>1911-05-25</inauguracion>
+  <productos>
+    <item>
+      <producto>Galletas Oreo</producto>
+      <sabor>Chocolate</sabor>
+      <peso>
+        <item>150g</item>
+        <item>300g</item>
+      </peso>
+      <vencimiento>2025-12-31</vencimiento>
+      <tacc>True</tacc>
+      <ingredientes>
+        <item>
+          <harina-de-trigo>True</harina-de-trigo>
+          <chocolate>True</chocolate>
+          <azucar>True</azucar>
+          <aceite-vegetal>True</aceite-vegetal>
+        </item>
+      </ingredientes>
+    </item>
+
+    <item>
+      <producto>Alfajores Terrabusi</producto>
+      <sabor>Dulce de Leche</sabor>
+      <peso>
+        <item>50g</item>
+        <item>70g</item>
+      </peso>
+      <vencimiento>2025-12-31</vencimiento>
+      <tacc>True</tacc>
+      <ingredientes>
+        <item>
+          <harina-de-trigo>True</harina-de-trigo>
+          <chocolate>True</chocolate>
+          <azucar>True</azucar>
+          <aceite-vegetal>True</aceite-vegetal>
+          <dulce-de-leche>True</dulce-de-leche>
+        </item>
+      </ingredientes>
+    </item>
+ 
+    <item>
+      <producto>Galletitas Dulces Licoln</producto>
+      <sabor>Vainilla</sabor>
+      <peso>
+        <item>153g</item>
+        <item>459g</item>
+      </peso>
+      <vencimiento>2025-12-31</vencimiento>
+      <tacc>True</tacc>
+      <ingredientes>
+        <item>
+          <harina-de-trigo>True</harina-de-trigo>
+          <leche>True</leche>
+          <azucar>True</azucar>
+          <aceite-vegetal>True</aceite-vegetal>
+        </item>
+      </ingredientes>
+    </item>
+
+    <item>
+      <producto>Galletitas Variedad</producto>
+      <sabor>Variados</sabor>
+      <peso>
+        <item>300g</item>
+        <item>390g</item>
+      </peso>
+      <vencimiento>2025-12-31</vencimiento>
+      <tacc>True</tacc>
+      <ingredientes>
+        <item>
+          <harina-de-trigo>True</harina-de-trigo>
+          <chocolate>True</chocolate>
+          <azucar>True</azucar>
+          <aceite-vegetal>True</aceite-vegetal>
+        </item>
+      </ingredientes>
+    </item>
+
+    <item>
+      <producto>Galletitas Duquesa</producto>
+      <sabor>Vainilla-Limon</sabor>
+      <peso>
+        <item>63g</item>
+        <item>115g</item>
+      </peso>
+      <vencimiento>2025-12-31</vencimiento>
+      <tacc>True</tacc>
+      <ingredientes>
+        <item>
+          <harina-de-trigo>True</harina-de-trigo>
+          <azucar>True</azucar>
+          <aceite-vegetal>True</aceite-vegetal>
+        </item>
+      </ingredientes>
+    </item>
+ </productos>
+ </root>
